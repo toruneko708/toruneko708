@@ -28,7 +28,7 @@ Web記事本文と画像のDOM上の関係を保ったまま、Markdown / JSON�
 
 Android / Backend / Windows / Alexaを組み合わせた緊急連絡システムMVPです。ACK、再送、通知、認証・資格情報分離を含むクロスプラットフォーム設計を検証しています。
 
-→ [mimamori-sos](https://github.com/toruneko708/mimamori-sos)
+→ [mimamori-sos-public](https://github.com/toruneko708/mimamori-sos-public)
 
 ※ MVP / 技術検証段階であり、公的な緊急通報や通知到達を保証する製品ではありません。
 
@@ -44,4 +44,3 @@ Android / Backend / Windows / Alexaを組み合わせた緊急連絡システム
 ## Technologies
 
 Python · JavaScript / Node.js · HTML / CSS · Kotlin · Jetpack Compose · Firebase / FCM · Cloudflare · GitHub · ChatGPT / Codex
-
